@@ -1,0 +1,109 @@
+PointmapVLA
+===========
+
+This repository contains code from, or derived from, the following projects.
+
+starVLA (https://github.com/starVLA/starVLA) — MIT License, Copyright (c)
+StarVLA Team. PointmapVLA keeps starVLA's layout; see UPSTREAM.md and LICENSE.
+
+Hugging Face Transformers (https://github.com/huggingface/transformers) —
+Apache License 2.0. starVLA/model/modules/vlm/qwen3_5/modeling_qwen3_5_pointmap.py
+contains a copy of the Qwen3.5 vision-model forward pass from transformers
+5.3.0 with a single addition for pointmap features. A copy of the license is in
+LICENSE-APACHE-2.0.
+
+Hugging Face Diffusers (https://github.com/huggingface/diffusers) — Apache License
+2.0, Copyright The HuggingFace Team. The transformer classes in
+starVLA/model/modules/action_model/flow_matching_head/cross_attention_dit.py, also used
+by PointmapVLA_ActionHeader.py, are adapted from it, via NVIDIA Isaac GR00T and starVLA.
+
+NVIDIA Isaac GR00T (https://github.com/NVIDIA/Isaac-GR00T) — Apache License
+2.0. The LeRobot dataset loader (starVLA/dataloader/gr00t_lerobot/ and
+starVLA/dataloader/lerobot_datasets.py), the flow-matching action head under
+starVLA/model/modules/action_model/ and multistep_wrapper.py, simulation_env.py and the
+two data_registry/data_config.py files under examples/simBenchmarks/ are derived from it,
+via starVLA, and have been modified.
+
+openpi (https://github.com/Physical-Intelligence/openpi) — Apache License 2.0.
+msgpack_numpy.py, image_tools.py, websocket_policy_client.py and
+websocket_policy_server.py under deployment/model_server/tools/ come from it, via
+starVLA; all but the first have been modified.
+
+msgpack-numpy (https://github.com/lebedov/msgpack-numpy) — BSD 3-Clause License.
+deployment/model_server/tools/msgpack_numpy.py is adapted from it.
+Copyright (c) 2013-2022, Lev E. Givon. All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions are
+    met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+      copyright notice, this list of conditions and the following
+      disclaimer in the documentation and/or other materials provided
+      with the distribution.
+    * Neither the name of Lev E. Givon nor the names of any
+      contributors may be used to endorse or promote products derived
+      from this software without specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+    "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+    LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+    A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+    OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+    LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+    DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+    THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+    (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+    OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+InternVLA-M1 (https://github.com/InternRobotics/InternVLA-M1), OpenVLA
+(https://github.com/openvla/openvla), Diffusion Policy
+(https://github.com/real-stanford/diffusion_policy) and SimplerEnv
+(https://github.com/simpler-env/SimplerEnv) — MIT License. starVLA was
+originally forked from InternVLA-M1, and the trainer, its utilities and the framework
+helpers still contain code from it.
+starVLA/training/trainer_utils/overwatch.py, save_dataset_statistics in
+starVLA/dataloader/__init__.py, the action un-normalization in starVLA/model/tools.py and
+the config reading in starVLA/model/framework/share_tools.py are modified from OpenVLA.
+RotationTransform in
+starVLA/dataloader/gr00t_lerobot/transform/state_action.py is adapted from Diffusion
+Policy, and multistep_wrapper.py also contains code from it. The LIBERO client
+model2libero_interface.py goes back to the policy clients of SimplerEnv. All of these came
+via starVLA.
+Copyright (c) InternVLA Team.
+Copyright (c) 2024 Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti.
+Copyright (c) 2023 Columbia Artificial Intelligence and Robotics Lab
+Copyright (c) 2024 simpler-env
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+Simulator dependencies are distributed as separately pinned repositories; see
+each repository for its license:
+  https://github.com/DAVIAN-Robotics/robosuite        (MIT, ARISE Initiative)
+  https://github.com/DAVIAN-Robotics/robocasa-kitchen (MIT, RoboCasa Team;
+                                                      RLDX-1 changes Apache-2.0)
+  https://github.com/DAVIAN-Robotics/LIBERO           (MIT)
+  https://github.com/DAVIAN-Robotics/LIBERO-plus      (no upstream license; see
+                                                      its NOTICE)
+
+Model weights are derived from Qwen3.5-4B (Qwen Team), which is distributed under
+the Apache License 2.0.

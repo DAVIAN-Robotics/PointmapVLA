@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use PointmapVLA, please cite the paper below."
+title: "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps"
+type: software
+authors:
+  - given-names: "Dongyoon"
+    family-names: "Hwang"
+  - given-names: "Dongjin"
+    family-names: "Kim"
+  - given-names: "Byungkun"
+    family-names: "Lee"
+  - given-names: "Kyungmin"
+    family-names: "Lee"
+  - given-names: "Dohyun"
+    family-names: "Lee"
+  - given-names: "Hojoon"
+    family-names: "Lee"
+  - given-names: "Minho"
+    family-names: "Park"
+  - given-names: "Jaegul"
+    family-names: "Choo"
+repository-code: "https://github.com/DAVIAN-Robotics/PointmapVLA"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps"
+  authors:
+    - given-names: "Dongyoon"
+      family-names: "Hwang"
+    - given-names: "Dongjin"
+      family-names: "Kim"
+    - given-names: "Byungkun"
+      family-names: "Lee"
+    - given-names: "Kyungmin"
+      family-names: "Lee"
+    - given-names: "Dohyun"
+      family-names: "Lee"
+    - given-names: "Hojoon"
+      family-names: "Lee"
+    - given-names: "Minho"
+      family-names: "Park"
+    - given-names: "Jaegul"
+      family-names: "Choo"
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  conference:
+    name: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2612.43639"
